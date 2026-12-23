@@ -1,5 +1,5 @@
-﻿Shimeles Tadesse Zelelew
-GeoAI Strategist | Climate Resilience Architect | Certified Remote Sensing Solution Developer
+Shimeles Tadesse Zelelew
+Associate Researcher (SSGI) | Remote Sensing & GeoAI Specialist | Climate Intelligence & Spatial Advisory
 Ethiopia ðŸ“§ shimtad2001g@gmail.com  ðŸ”—LinkedIn ðŸ’»GitHubðŸŒPortfolio  
 Executive Profile
 Senior Environmental Advisor and Geospatial & AI Specialist dedicated to bridging the gap between highland smallholder producers, global markets, and climate resilience. I architect fully automated, end-to-end geospatial workflows that translate complex Earth Observation (EO) data into strategy-ready intelligence. My work is driven by a commitment to "Technological Sovereignty"â€”building scalable, locally-owned solutions that empower climate-vulnerable regions to proactively navigate environmental risk, optimize ESG reporting, and drive sustainable governance.
@@ -7,9 +7,9 @@ Core Competencies & Technical Skills
 o	Geospatial & Earth Observation (EO): PostGIS, QGIS, ArcGIS, Sentinel-1/2, Landsat, CHIRPS, Multi-Index Fusion (NDVI, Rainfall, Soil Moisture).
 o	GeoAI & Machine Learning: Self-Supervised Learning, Predictive Modeling (Yield & Health Prediction), Automated Cartography, Computer Vision.
 o	Data Engineering & Programming: Python, Cloud Infrastructure (Netlify, Streamlit), Spatial Cloud Intelligence Pipelines.
-o	Strategic Advisory: Environmental Safeguards (EIA & ESMP), Climate Resilience Architecture, ESG Reporting, Forest MRV (Monitoring, Reporting, and Verification).
+o	Strategic Advisory: Environmental Safeguards (EIA & ESMP), Climate Resilience Planning, ESG Reporting, Forest MRV (Monitoring, Reporting, and Verification).
 Professional Experience
-Senior Environmental Advisor | Geo-AI & Climate Resilience Architect
+Associate Researcher (SSGI) | Remote Sensing & GeoAI Specialist
 Independent Consultancy & Advisory
 o	Design end-to-end GeoAI pipelines to monitor ecosystem vitality at scale for basin authorities and policymakers.
 o	Convert high-dimensional Earth Observation data into intuitive, strategy-ready intelligence for executive leadership.
@@ -42,7 +42,7 @@ o	Certification: Remote Sensing Solution Developer Level-III
 Thought Leadership & Community Impact
 o	Advocacy: Actively publishes frameworks for scaling GeoAI for strategic environmental resilience and African climate adaptation.
 o	Mentorship: Leading youth-led geospatial initiatives (OpenMapLink Ethiopia) to empower communities with mapping and data skills.
-o	Focus Areas: Climate resilience architecture, environmental safeguards (EIA & ESMP), and data-driven policy briefs for highland agricultural communities.
+o	Focus Areas: Climate Resilience Planning, environmental safeguards (EIA & ESMP), and data-driven policy briefs for highland agricultural communities.
 
 
 
