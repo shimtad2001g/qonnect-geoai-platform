@@ -1,0 +1,125 @@
+﻿{
+  "ET": {
+    "country": "Ethiopia",
+    "categories": {
+      "field_crops": [
+        { "id": "et_teff", "name": "Teff", "checked": true },
+        { "id": "et_maize", "name": "Maize", "checked": true },
+        { "id": "et_wheat", "name": "Wheat", "checked": true },
+        { "id": "et_barley", "name": "Barley", "checked": true },
+        { "id": "et_sorghum", "name": "Sorghum", "checked": true },
+        { "id": "et_faba_bean", "name": "Faba Bean", "checked": true },
+        { "id": "et_field_pea", "name": "Field Pea", "checked": true },
+        { "id": "et_chickpea", "name": "Chickpea", "checked": true },
+        { "id": "et_lentil", "name": "Lentil", "checked": true },
+        { "id": "et_sesame", "name": "Sesame", "checked": true }
+      ],
+      "vegetables": [
+        { "id": "et_kale", "name": "Ethiopian Kale (Gomen)", "checked": true },
+        { "id": "et_onion", "name": "Red Onion", "checked": true },
+        { "id": "et_tomato", "name": "Tomato", "checked": true },
+        { "id": "et_potato", "name": "Potato", "checked": true },
+        { "id": "et_cabbage", "name": "Cabbage", "checked": true },
+        { "id": "et_garlic", "name": "Garlic", "checked": true },
+        { "id": "et_pepper", "name": "Pepper / Chili", "checked": true },
+        { "id": "et_carrot", "name": "Carrot", "checked": true },
+        { "id": "et_beetroot", "name": "Beetroot", "checked": true },
+        { "id": "et_green_beans", "name": "Green Beans", "checked": true }
+      ],
+      "fruits": [
+        { "id": "et_banana", "name": "Banana", "checked": true },
+        { "id": "et_mango", "name": "Mango", "checked": true },
+        { "id": "et_avocado", "name": "Avocado", "checked": true },
+        { "id": "et_papaya", "name": "Papaya", "checked": true },
+        { "id": "et_orange", "name": "Orange / Citrus", "checked": true },
+        { "id": "et_lemon", "name": "Lemon / Lime", "checked": true },
+        { "id": "et_guava", "name": "Guava", "checked": true },
+        { "id": "et_pineapple", "name": "Pineapple", "checked": true },
+        { "id": "et_watermelon", "name": "Watermelon", "checked": true },
+        { "id": "et_apple", "name": "Apple (Highland)", "checked": true }
+      ]
+    }
+  },
+  "KE": {
+    "country": "Kenya",
+    "categories": {
+      "field_crops": [
+        { "id": "ke_maize", "name": "Maize", "checked": true },
+        { "id": "ke_wheat", "name": "Wheat", "checked": true },
+        { "id": "ke_sorghum", "name": "Sorghum", "checked": true },
+        { "id": "ke_millet", "name": "Millet", "checked": true },
+        { "id": "ke_beans", "name": "Common Beans", "checked": true },
+        { "id": "ke_cowpeas", "name": "Cowpeas", "checked": true },
+        { "id": "ke_pigeon_peas", "name": "Pigeon Peas", "checked": true },
+        { "id": "ke_green_grams", "name": "Green Grams (Ndengu)", "checked": true },
+        { "id": "ke_rice", "name": "Rice", "checked": true },
+        { "id": "ke_cassava", "name": "Cassava", "checked": true }
+      ],
+      "vegetables": [
+        { "id": "ke_sukuma", "name": "Sukuma Wiki (Collard Greens)", "checked": true },
+        { "id": "ke_tomato", "name": "Tomato", "checked": true },
+        { "id": "ke_onion", "name": "Bulb Onion", "checked": true },
+        { "id": "ke_cabbage", "name": "Cabbage", "checked": true },
+        { "id": "ke_potato", "name": "Potato (Irish)", "checked": true },
+        { "id": "ke_french_beans", "name": "French Beans", "checked": true },
+        { "id": "ke_carrot", "name": "Carrot", "checked": true },
+        { "id": "ke_capsicum", "name": "Capsicum (Bell Pepper)", "checked": true },
+        { "id": "ke_spinach", "name": "Spinach", "checked": true },
+        { "id": "ke_cucumber", "name": "Cucumber", "checked": true }
+      ],
+      "fruits": [
+        { "id": "ke_mango", "name": "Mango", "checked": true },
+        { "id": "ke_avocado", "name": "Avocado", "checked": true },
+        { "id": "ke_banana", "name": "Banana", "checked": true },
+        { "id": "ke_pineapple", "name": "Pineapple", "checked": true },
+        { "id": "ke_passion", "name": "Passion Fruit", "checked": true },
+        { "id": "ke_watermelon", "name": "Watermelon", "checked": true },
+        { "id": "ke_papaya", "name": "Papaya (Pawpaw)", "checked": true },
+        { "id": "ke_orange", "name": "Orange", "checked": true },
+        { "id": "ke_macadamia", "name": "Macadamia", "checked": true },
+        { "id": "ke_lemon", "name": "Lemon / Lime", "checked": true }
+      ]
+    }
+  },
+  "UG": {
+    "country": "Uganda",
+    "categories": {
+      "field_crops": [
+        { "id": "ug_maize", "name": "Maize", "checked": true },
+        { "id": "ug_beans", "name": "Beans (Common)", "checked": true },
+        { "id": "ug_cassava", "name": "Cassava", "checked": true },
+        { "id": "ug_sweet_potato", "name": "Sweet Potato", "checked": true },
+        { "id": "ug_rice", "name": "Rice", "checked": true },
+        { "id": "ug_sorghum", "name": "Sorghum", "checked": true },
+        { "id": "ug_millet", "name": "Millet (Finger)", "checked": true },
+        { "id": "ug_groundnuts", "name": "Groundnuts", "checked": true },
+        { "id": "ug_soybeans", "name": "Soybeans", "checked": true },
+        { "id": "ug_sesame", "name": "Sesame (Simsim)", "checked": true }
+      ],
+      "vegetables": [
+        { "id": "ug_dodo", "name": "Amaranth Greens (Dodo)", "checked": true },
+        { "id": "ug_tomato", "name": "Tomato", "checked": true },
+        { "id": "ug_cabbage", "name": "Cabbage", "checked": true },
+        { "id": "ug_onion", "name": "Onion", "checked": true },
+        { "id": "ug_nakati", "name": "Nakati", "checked": true },
+        { "id": "ug_eggplant", "name": "Eggplant (Biringanya)", "checked": true },
+        { "id": "ug_carrot", "name": "Carrot", "checked": true },
+        { "id": "ug_irish_potato", "name": "Irish Potato", "checked": true },
+        { "id": "ug_capsicum", "name": "Green Pepper (Capsicum)", "checked": true },
+        { "id": "ug_okra", "name": "Okra", "checked": true }
+      ],
+      "fruits": [
+        { "id": "ug_matooke", "name": "Matooke (Cooking Banana)", "checked": true },
+        { "id": "ug_sweet_banana", "name": "Sweet Banana", "checked": true },
+        { "id": "ug_pineapple", "name": "Pineapple", "checked": true },
+        { "id": "ug_mango", "name": "Mango", "checked": true },
+        { "id": "ug_avocado", "name": "Avocado", "checked": true },
+        { "id": "ug_passion", "name": "Passion Fruit", "checked": true },
+        { "id": "ug_watermelon", "name": "Watermelon", "checked": true },
+        { "id": "ug_jackfruit", "name": "Jackfruit", "checked": true },
+        { "id": "ug_papaya", "name": "Papaya (Pawpaw)", "checked": true },
+        { "id": "ug_citrus", "name": "Citrus (Orange / Tangerine)", "checked": true }
+      ]
+    }
+  }
+}
